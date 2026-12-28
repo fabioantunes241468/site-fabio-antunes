@@ -8,7 +8,7 @@ Desenvolvimento de Software, no Instituto Vaz Serra.
 - CSS 
 
 ## Ver o site
-(link do site, que vão obter no passo 10)
+https://fabioantunes241468.github.io/site-fabio-antunes/
 
 ## Autor
 Fábio Antunes, 10.º C
